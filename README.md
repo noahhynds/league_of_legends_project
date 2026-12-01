@@ -14,7 +14,7 @@ Currently in development.
 - [x] API rate limiting and retries
 - [x] Pagination
 - [x] Date-based match retrieval
-- [ ] Large-scale data collection
+- [x] Large-scale data collection
 - [ ] Exploratory data analysis
 - [ ] PostgreSQL integration
 - [ ] Feature engineering
